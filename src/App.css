@@ -1,0 +1,175 @@
+html, body, #root {
+  margin: 0;
+  height: 100%;
+  width: 100%;
+  background: #03060f;
+  color: #e5e7eb;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  overflow: hidden;
+}
+
+#root {
+  border: none;
+}
+
+.app {
+  position: fixed;
+  inset: 0;
+}
+
+.app canvas {
+  display: block;
+}
+
+.panel {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  width: 320px;
+  max-width: calc(100vw - 32px);
+  padding: 16px 18px;
+  background: rgba(7, 11, 22, 0.78);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 10px;
+  backdrop-filter: blur(8px);
+  font-size: 13px;
+  line-height: 1.5;
+  color: #e5e7eb;
+}
+
+.panel h1 {
+  margin: 0 0 2px;
+  font-size: 18px;
+  letter-spacing: 0.02em;
+  color: #f3f4f6;
+  font-weight: 600;
+}
+
+.panel .sub {
+  margin: 0 0 12px;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.panel .status {
+  margin: 8px 0;
+}
+
+.panel .status.error {
+  color: #fca5a5;
+}
+
+.legend {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+  font-size: 12px;
+  color: #cbd5e1;
+}
+
+.legend .dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+.detail {
+  border-top: 1px solid rgba(148, 163, 184, 0.18);
+  margin-top: 12px;
+  padding-top: 12px;
+}
+
+.detail h2 {
+  margin: 0 0 6px;
+  font-size: 15px;
+  color: #f3f4f6;
+  font-weight: 600;
+}
+
+.detail .pha {
+  color: #fb923c;
+  font-weight: 600;
+  margin: 0 0 6px;
+  font-size: 12px;
+}
+
+.detail dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 4px 12px;
+  margin: 0;
+  font-size: 12px;
+}
+
+.detail dt {
+  color: #94a3b8;
+}
+
+.detail dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.footer {
+  margin: 14px 0 0;
+  font-size: 11px;
+  color: #64748b;
+}
+
+.time {
+  position: absolute;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 16px;
+  background: rgba(7, 11, 22, 0.78);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 999px;
+  backdrop-filter: blur(8px);
+  font-size: 13px;
+}
+
+.time button {
+  background: #1e293b;
+  color: #e5e7eb;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  border-radius: 6px;
+  padding: 4px 12px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.time button:hover {
+  background: #334155;
+}
+
+.time .date {
+  font-variant-numeric: tabular-nums;
+  color: #cbd5e1;
+  min-width: 90px;
+}
+
+.time label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.time input[type="range"] {
+  width: 140px;
+}
+
+.time .speedval {
+  font-variant-numeric: tabular-nums;
+  min-width: 56px;
+  color: #cbd5e1;
+}
